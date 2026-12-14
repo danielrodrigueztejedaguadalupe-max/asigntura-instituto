@@ -1,5 +1,4 @@
 <?php
-
 $asignaturas = [
     [
         "nombre" => "Desarrollo web en entorno servidor",
